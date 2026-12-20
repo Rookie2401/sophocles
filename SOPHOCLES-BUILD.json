@@ -1,0 +1,146 @@
+{
+ "readerSource": {
+  "repository": "Rookie2401/go-v0",
+  "commit": "10ebe457504f1509ea17d34791512bab62afcced",
+  "path": "packages/sophocles",
+  "branch": "orthotext/author-editions",
+  "spec": "orthotext/readers/specs/sophocles.json"
+ },
+ "readerId": "sophocles",
+ "build": {
+  "id": "ecf3416b92b8",
+  "dataId": "04417bc41101",
+  "command": "vite build -c packages/sophocles/vite.config.ts --mode standalone",
+  "base": "./",
+  "serviceUrl": "https://go-v0.onrender.com",
+  "referenceAssetBase": "https://huggingface.co/datasets/GoLearn/language-store/resolve/24b7b982479578277329eb103245a65c08ff2794/"
+ },
+ "greekWordStore": {
+  "base": "https://huggingface.co/datasets/GoLearn/language-store/resolve/fcc9dbee4a47b927de18384fe8efb74de7b4b012/",
+  "set": "lexicon/el/word",
+  "manifestSha256": "42a8df7c284d4e32f578cbbca753c2f8d16e2e370844cd46748eca12fda2191b",
+  "scope": "the tap tables of this reader read lexicon/el/word/ from this revision; every other request uses build.referenceAssetBase"
+ },
+ "corpus": {
+  "works": 7,
+  "books": 7,
+  "chapters": 107,
+  "units": 10124,
+  "characters": 349250,
+  "approvedCorrections": 1
+ },
+ "works": [
+  {
+   "id": "sophocles-ajax-grc",
+   "units": 1376,
+   "unitsSha256": "96cdb063b82e2b5416eae95867211c4f39df9966c13f5252a7a867df1df9f86b",
+   "witness": [
+    "e28f7bbb18c0507ddf269973dd343abd171655a3c4e5f7f9981edb76066152a4"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "sophocles-antigone-grc",
+   "units": 1257,
+   "unitsSha256": "5f4622f72f0cfc0efd0f04091bee6df901867164c69a135d4aaa5baa726d61d8",
+   "witness": [
+    "31c8406f7bc42d29f782b18a0df577785c42609b64a967f1b93667b4f6cbb866"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "sophocles-electra-grc",
+   "units": 1487,
+   "unitsSha256": "100cc08d7731946257bf691d31ecc4632d2b12772e962b972312abec21a7df3c",
+   "witness": [
+    "1b47ef2b4e9a6864db802e9ed8640566a42a3c119e046c29473706dcafaf15f0"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "sophocles-oedipus-at-colonus-grc",
+   "units": 1815,
+   "unitsSha256": "abbe642cadc4e1eb313e2c6ab517a76e3d0f6cd7f76e5c5d0c3835dc36413979",
+   "witness": [
+    "002bbaf1da3a8ac2392c406e1fc7646d2616e02b00ed16ca710ed24b8c698c2c"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "sophocles-oedipus-tyrannus-grc",
+   "units": 1482,
+   "unitsSha256": "790efbb5b9d21e0f42d85c94455758362d5c6f79c3af22948b2939bad6b7d57e",
+   "witness": [
+    "d1f731cc8a9adda54898c59d52c5f1da818a7b5704987357cfd472469e51025d"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "sophocles-philoctetes-grc",
+   "units": 1465,
+   "unitsSha256": "9da56e64277b0498b944de279e654fd3c611552be2025742ebad1ccba55b7a9e",
+   "witness": [
+    "7d4d8e47fefbadfe96567f179976d5d81ef3b462a568d955c5e0437d7e38d920"
+   ],
+   "corrections": []
+  },
+  {
+   "id": "sophocles-trachiniae-grc",
+   "units": 1242,
+   "unitsSha256": "bf5fcb7247d010ae149553b80fc2640fbb262d0d14bfb14dfdbafcb13daa8d9e",
+   "witness": [
+    "96ff52363219b10a5561e118de24fee4aa1c6cb1bb157286ec2f3dd5be0e7df7"
+   ],
+   "corrections": [
+    "pc-316"
+   ]
+  }
+ ],
+ "hashes": {
+  "spec": "6dfdef7931eceac4872cc348760a9b63fc93f37179ba1cb29abdc8b56cb2b850",
+  "manifest": "ca27cf98707e0308afedd4e93005005032bd4e8da0de57c24fa554408acd6a72",
+  "pins": "c297a3c93794cc0b3c5a90fb2bb0eda9151b511fbbf88f6853c876cdd591bf4b",
+  "languageStorePin": "61d115153a10e40c10dcac30f8936522ec0fbf0d6307d81ede8259f8a5ffc919"
+ },
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "README.md": "3b8f9b9dcb9a64a8c7d534d1dd070ca97e62a7fad953dc7c11804c76cbe8972c",
+  "assets/index-DC52KMcl.js": "fd06e086e0fff0031be9980d669868e70f7000257fa1159fbff824914983bb05",
+  "assets/index-Dxv9bYD9.css": "eba92da50938418a216290fcf827111938ecd12049f2f5b5f41ca5024a862b6d",
+  "config.json": "12e3ea610e89befb344707958ecd8a63edcc471783a19f0edbc1164e18e6e1fc",
+  "data/LICENSE.md": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
+  "data/SOURCES.json": "397836cf8992826bfcce01eaf3761092bb57e19343c238de7d0904a324f99ab7",
+  "data/canon.json": "c09d1085e239293b20b8fd59fe3ba59bec88ff59c862788d346176616d83d6a6",
+  "data/el/SophAjax.json": "a72c33a9688b73893580472ffd93d4a6bd217dc65290d0ab9b0d6ac05b9937a4",
+  "data/el/SophAntigone.json": "c3cd7a23141c3c66026b2261966aea2a09da41a8903f406b9111be45c437db25",
+  "data/el/SophElectra.json": "aef3b716962d8d7355a917da1767f5e73553dc252a1839453d709a06ac3af5f0",
+  "data/el/SophOedipusAtColonus.json": "adce1ec994ce51d1684ef3a2b6688c0d41c5ea064db3ea943b3467956abf68a4",
+  "data/el/SophOedipusTyrannus.json": "16119471725c4ae3ce81899205fa4dddc37dab20c087836a0f69df8cf6cfb534",
+  "data/el/SophPhiloctetes.json": "96a1498b3fdeefbc1c584f584d9b4f6a26fbe89d958ee7d454af98e12264abe4",
+  "data/el/SophTrachiniae.json": "8fc479493fe01f3275c7ebb58f302967a52aed19bf43fad1e8f67f21e08d5451",
+  "fonts/EB-Garamond-OFL.txt": "4526d9c2691049275a5377160ac2793524bcaf33d39018ef7bdb69567cce0834",
+  "fonts/FONTS.md": "02818b717b503f80c40339dfc635938cc980b44a7c6becf1a0e42f562bda74bf",
+  "fonts/eb-garamond-greek-400-italic.woff2": "9a9f37128dd79d5a77aa61c0c91b8ce9957bf202c35721b13430a157819f53e3",
+  "fonts/eb-garamond-greek-400-normal.woff2": "cf3c11d71feff9a83eb2b0f645d22fd0ee5106670f2952b9c8fafd437b8934ee",
+  "fonts/eb-garamond-greek-600-normal.woff2": "2642d012e0c9933984583a4b741fc77b79acd732ef14665a26ec2a02fcde5b1e",
+  "fonts/eb-garamond-greek-ext-400-italic.woff2": "0fbbfca37bdd1b4f99f7c38ad25918e25a620aabc4bbc13e78f9319cb0a5a718",
+  "fonts/eb-garamond-greek-ext-400-normal.woff2": "08fe7428844a6dc86f26bc5ca46df1d0ac405ee582afd8a90fe1002320256a7e",
+  "fonts/eb-garamond-greek-ext-600-normal.woff2": "413ce0ca152bdf6d31fff5f45ded52db9ca23bd3b07bcac01102da526ada9170",
+  "fonts/eb-garamond-latin-400-italic.woff2": "fc5851c4466e73bec048bb62d65f8abadf70d602816687e6d364214e35fa8abb",
+  "fonts/eb-garamond-latin-400-normal.woff2": "912929dba0faab5e151849ea5e988adba3080ad6d2bcc4dbff27aa427896498d",
+  "fonts/eb-garamond-latin-600-normal.woff2": "6a195b7e4f518d53813581f415d7956e02049dd2762b4b9a3af80d56b4257e28",
+  "fonts/frank-ruhl-libre-OFL.txt": "50c0eb4a3c52ee73ec0a4992bd5c26208bb8ec57f150af7a536b4bcaaae1a954",
+  "fonts/frank-ruhl-libre-hebrew-400-normal.woff2": "a285b14985fe4ea86dc9d7bbf6914f48b753cc95c87ee2da3d78e73a0086b7fe",
+  "fonts/frank-ruhl-libre-hebrew-500-normal.woff2": "4a453ca787a3817f86b9b89dfd9aba66b3180ec5fb900f125047d65832354530",
+  "icons/apple-touch-icon.png": "20841e3a18078ca6e5dc82bc18d7dbd86ab1ea8628d052f046d20337845117aa",
+  "icons/icon-192.png": "a45ed0aa9af59290502ba66097a033f3c52cbf2908fb0cfcc6144872ab79327c",
+  "icons/icon-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
+  "icons/icon-maskable-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
+  "icons/icon.svg": "28324cafed0d0f79f0795440272fa196da855d2089d7bbe52de5baf04458d59a",
+  "index.html": "fef7746d19e3f0553203288a8845d031c8b55b5974c464bec039c57ef0ff2869",
+  "manifest.webmanifest": "bfb9d30853ae09d86519d92d0fea5929bae4994c07f560127633e1530588bdfe",
+  "provenance/CORRECTIONS.md": "3d86e387c4483b659b0a0b32cbd5e42b30a068b5bc25c12a3a9ecb60b8fa6398",
+  "provenance/NOTICE.md": "4c9d1ccc2660919c7a77e1076519e78792fe681bc81b0da0c5805b6014a6ffec",
+  "sw.js": "ecbc75e1d0bb313a9b1a03bbfaeecf385f1f140b91b62ebac04445232199f644"
+ }
+}

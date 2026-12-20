@@ -1,0 +1,20 @@
+{
+  "name": "Sophocles",
+  "short_name": "Sophocles",
+  "description": "The 7 works of Sophocles in this reader, in Greek, with GoLearn.",
+  "lang": "en",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#f7f2e8",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

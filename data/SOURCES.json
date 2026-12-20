@@ -1,0 +1,491 @@
+{
+ "schema": "author-edition-sources@2",
+ "lane": "sophocles",
+ "readerId": "sophocles",
+ "author": "Sophocles",
+ "licence": {
+  "name": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "short": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "shareAlike": true,
+  "notice": "The Greek transcription is shared by the Perseus Digital Library (canonical-greekLit) under CC BY-SA 4.0; this reader’s text files are shared under the same licence. Changes: the transcription’s TEI XML was cut into the edition’s numbered lines for this reader, with the editor’s deletions, supplements and gaps shown as [ ], ⟨ ⟩ and ⟨…⟩. In this reader, 1 place, in Trachiniae: a reading of the transcription was corrected against the printed edition, where the transcription misread it. No word of the other works was changed. Each corrected place is marked in the text and listed under “View sources” with the transcription’s reading, the printed reading, the printed page and line and the scan, and in the correction log shipped with this reader (provenance/CORRECTIONS.md). These changes are not endorsed by the distributor.",
+  "file": "data/LICENSE.md",
+  "sha256": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
+  "attribution": {
+   "text": "Perseus Digital Library, Tufts University",
+   "href": "https://www.perseus.tufts.edu/"
+  }
+ },
+ "input": "Each work’s units (lines, with the line numbers the transcription gives them) are taken from the transcription’s TEI XML file named under the work, whose SHA-256 is given, and compared word for word with a second copy of the same transcription prepared separately; where the transcription misreads the printed edition and two independent readings of the printed page agree, the printed reading is restored and marked (printCorrections).",
+ "marks": {
+  "[ ]": "words the editor deletes (shown, not removed)",
+  "⟨ ⟩": "words the editor supplies",
+  "⟨…⟩": "a gap (lacuna) the edition marks",
+  "sic": "the witness reading kept as printed",
+  "corr": "a correction printed by the edition",
+  "print-correction": "a reading corrected from the printed edition, where the transcription misread it (dashed underline; witness and print readings, edition and page under the unit below)",
+  "foreign": "words the edition prints in another language (an excerpt heading, a Latin citation, an editor’s Latin)",
+  "speaker-label": "a speaker’s name printed in the running text (not a word of the text)",
+  "verse-line": "verse quoted inside prose"
+ },
+ "works": [
+  {
+   "workId": "sophocles-ajax-grc",
+   "title": "Ajax",
+   "native": "Αἴας",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg003.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg003.perseus-grc2",
+   "bookIds": [
+    "SophAjax"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 2. London and New York: William Heinemann Ltd. and The Macmillan Company, 1913.",
+   "editionCatalogue": "Sophocles, Volume 2. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1913.",
+   "editionHeader": "Sophocles Sophocles Ajax. Electra. Trachiniae. Philoctetes Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1913 2 The Loeb classical library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg003.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg003.perseus-grc2.xml",
+     "sha256": "e28f7bbb18c0507ddf269973dd343abd171655a3c4e5f7f9981edb76066152a4"
+    }
+   ],
+   "source": {
+    "units": 1376,
+    "unitsSha256": "96cdb063b82e2b5416eae95867211c4f39df9966c13f5252a7a867df1df9f86b",
+    "counts": {
+     "units": 1376,
+     "tokens": 7915,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1376,
+     "labels": 309,
+     "marks": {
+      "del": 5,
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "sophocles-antigone-grc",
+   "title": "Antigone",
+   "native": "Ἀντιγόνη",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 2,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg002.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg002.perseus-grc2",
+   "bookIds": [
+    "SophAntigone"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 1. London and New York: William Heinemann Ltd. and The Macmillan Company, 1912.",
+   "editionCatalogue": "Sophocles, Volume 1. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1912.",
+   "editionHeader": "Sophocles Sophocles Oedipus the king. Oedipus at Colonus. Antigone Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1912 1 The Loeb classical library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg002.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg002.perseus-grc2.xml",
+     "sha256": "31c8406f7bc42d29f782b18a0df577785c42609b64a967f1b93667b4f6cbb866"
+    }
+   ],
+   "source": {
+    "units": 1257,
+    "unitsSha256": "5f4622f72f0cfc0efd0f04091bee6df901867164c69a135d4aaa5baa726d61d8",
+    "counts": {
+     "units": 1257,
+     "tokens": 7360,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1257,
+     "labels": 298,
+     "marks": {
+      "add": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "sophocles-electra-grc",
+   "title": "Electra",
+   "native": "Ἠλέκτρα",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg005.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg005.perseus-grc2",
+   "bookIds": [
+    "SophElectra"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 2. London and New York: William Heinemann Ltd. and The Macmillan Company, 1913.",
+   "editionCatalogue": "Sophocles, Volume 2. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1913.",
+   "editionHeader": "Sophocles Sophocles Ajax. Electra. Trachiniae. Philoctetes Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1913 2 The Loeb classical library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg005.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg005.perseus-grc2.xml",
+     "sha256": "1b47ef2b4e9a6864db802e9ed8640566a42a3c119e046c29473706dcafaf15f0"
+    }
+   ],
+   "source": {
+    "units": 1487,
+    "unitsSha256": "100cc08d7731946257bf691d31ecc4632d2b12772e962b972312abec21a7df3c",
+    "counts": {
+     "units": 1487,
+     "tokens": 8706,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1487,
+     "labels": 420,
+     "marks": {
+      "del": 1,
+      "gap": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "sophocles-oedipus-at-colonus-grc",
+   "title": "Oedipus at Colonus",
+   "native": "Οἰδίπους ἐπὶ Κολωνῷ",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg007.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg007.perseus-grc2",
+   "bookIds": [
+    "SophOedipusAtColonus"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 1. London and New York: William Heinemann Ltd. and The Macmillan Company, 1912.",
+   "editionCatalogue": "Sophocles, Volume 1. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1912.",
+   "editionHeader": "Sophocles Sophocles Ajax. Electra. Trachiniae. Philoctetes Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1912 1 The Loeb classical library Internet Archive",
+   "editionDisagreement": "The catalogue record and the transcription’s header disagree: the header names the contents of volume 2 (1913) but gives the year 1912 and volume 1; the catalogue record places this work in volume 1, 1912. The citation above follows the catalogue record; the header is shown as it stands.",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg007.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg007.perseus-grc2.xml",
+     "sha256": "002bbaf1da3a8ac2392c406e1fc7646d2616e02b00ed16ca710ed24b8c698c2c"
+    }
+   ],
+   "source": {
+    "units": 1815,
+    "unitsSha256": "abbe642cadc4e1eb313e2c6ab517a76e3d0f6cd7f76e5c5d0c3835dc36413979",
+    "counts": {
+     "units": 1815,
+     "tokens": 10401,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1815,
+     "labels": 545,
+     "marks": {
+      "gap": 6,
+      "corr": 2,
+      "add": 1,
+      "sic": 1,
+      "del": 2
+     }
+    }
+   }
+  },
+  {
+   "workId": "sophocles-oedipus-tyrannus-grc",
+   "title": "Oedipus Tyrannus",
+   "native": "Οἰδίπους Τύραννος",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg004.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg004.perseus-grc2",
+   "bookIds": [
+    "SophOedipusTyrannus"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 1. London and New York: William Heinemann Ltd. and The Macmillan Company, 1912.",
+   "editionCatalogue": "Sophocles, Volume 1. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1912.",
+   "editionHeader": "Sophocles Sophocles Oedipus the king. Oedipus at Colonus. Antigone Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1912 1 The Loeb classical library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg004.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg004.perseus-grc2.xml",
+     "sha256": "d1f731cc8a9adda54898c59d52c5f1da818a7b5704987357cfd472469e51025d"
+    }
+   ],
+   "source": {
+    "units": 1482,
+    "unitsSha256": "790efbb5b9d21e0f42d85c94455758362d5c6f79c3af22948b2939bad6b7d57e",
+    "counts": {
+     "units": 1482,
+     "tokens": 9289,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1482,
+     "labels": 457,
+     "marks": {
+      "gap": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "sophocles-philoctetes-grc",
+   "title": "Philoctetes",
+   "native": "Φιλοκτήτης",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg006.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg006.perseus-grc2",
+   "bookIds": [
+    "SophPhiloctetes"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 2. London and New York: William Heinemann Ltd. and The Macmillan Company, 1913.",
+   "editionCatalogue": "Sophocles, Volume 2. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1913.",
+   "editionHeader": "Sophocles Sophocles Ajax. Electra. Trachiniae. Philoctetes Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1913 2 The Loeb classical library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg006.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg006.perseus-grc2.xml",
+     "sha256": "7d4d8e47fefbadfe96567f179976d5d81ef3b462a568d955c5e0437d7e38d920"
+    }
+   ],
+   "source": {
+    "units": 1465,
+    "unitsSha256": "9da56e64277b0498b944de279e654fd3c611552be2025742ebad1ccba55b7a9e",
+    "counts": {
+     "units": 1465,
+     "tokens": 8832,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1465,
+     "labels": 413,
+     "marks": {
+      "del": 1
+     }
+    }
+   }
+  },
+  {
+   "workId": "sophocles-trachiniae-grc",
+   "title": "Trachiniae",
+   "native": "Τραχίνιαι",
+   "dialect": "Attic dramatic verse; the lyric passages (choral odes, monodies) are in literary Doric and are not converted",
+   "kind": "drama",
+   "scheme": [
+    "line"
+   ],
+   "schemes": [
+    "line"
+   ],
+   "grouping": "pages of 100 lines (fixed ranges of the line number), labelled first–last",
+   "notes": [],
+   "lostBooks": [],
+   "missingBooks": [],
+   "marksNotShown": {},
+   "notNfc": 0,
+   "editor": "Francis Storr",
+   "witnessLabels": 0,
+   "provenance": "Perseus canonical-greekLit TEI XML, urn:cts:greekLit:tlg0011.tlg001.perseus-grc2",
+   "licenseClaim": "Source TEI: CC-BY-SA (Perseus Digital Library / canonical-greekLit); underlying edition/translation text is public domain.",
+   "ctsUrn": "urn:cts:greekLit:tlg0011.tlg001.perseus-grc2",
+   "bookIds": [
+    "SophTrachiniae"
+   ],
+   "titleSource": "the catalogue record",
+   "nativeSource": "the transcription’s header (its Greek title)",
+   "edition": "Francis Storr, editor. Sophocles, volume 2. London and New York: William Heinemann Ltd. and The Macmillan Company, 1913.",
+   "editionCatalogue": "Sophocles, Volume 2. Storr, Francis, editor. London; New York: William Heinemann Ltd.; The Macmillan Company, 1913.",
+   "editionHeader": "Sophocles Sophocles Ajax. Electra. Trachiniae. Philoctetes Francis Storr London New York William Heinemann Ltd. The Macmillan Company 1913 2 The Loeb classical library Internet Archive",
+   "upstream": {
+    "repository": "PerseusDL/canonical-greekLit",
+    "url": "https://github.com/PerseusDL/canonical-greekLit",
+    "files": [
+     "tlg0011.tlg001.perseus-grc2.xml"
+    ]
+   },
+   "witness": [
+    {
+     "path": "tlg0011.tlg001.perseus-grc2.xml",
+     "sha256": "96ff52363219b10a5561e118de24fee4aa1c6cb1bb157286ec2f3dd5be0e7df7"
+    }
+   ],
+   "printCorrections": {
+    "count": 1,
+    "log": "provenance/CORRECTIONS.md",
+    "items": [
+     {
+      "id": "pc-316",
+      "line": "861",
+      "transcription": "ἐφάνη",
+      "printed": "ἐφήνη",
+      "edition": "Francis Storr, editor. Sophocles, volume 2. London and New York: William Heinemann Ltd. and The Macmillan Company, 1913.",
+      "place": "page 324, 22nd line of the page",
+      "scan": "sophoclesstor02sophuoft",
+      "scanUrl": "https://archive.org/details/sophoclesstor02sophuoft",
+      "image": "n335"
+     }
+    ]
+   },
+   "source": {
+    "units": 1242,
+    "unitsSha256": "bf5fcb7247d010ae149553b80fc2640fbb262d0d14bfb14dfdbafcb13daa8d9e",
+    "counts": {
+     "units": 1242,
+     "tokens": 7295,
+     "repeatedCitations": 0,
+     "uncited": 0,
+     "lines": 1242,
+     "labels": 272,
+     "marks": {
+      "del": 1
+     }
+    }
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "workId": "sophocles-ichneutae-grc",
+   "reason": "held back: only 99.41% of its words could be matched between the two copies of the transcription that were compared"
+  }
+ ],
+ "totals": {
+  "works": 7,
+  "books": 7,
+  "chapters": 107,
+  "units": 10124,
+  "characters": 349250
+ },
+ "limits": "This reader adds no translation, commentary or apparatus. Line numbers are the transcription’s own: some numbers are skipped (Antigone has 1,257 lines numbered up to 1,353) and some lines carry a letter (394a); no line of the transcription is left out where a number is skipped. Nothing here has been reviewed by a specialist. Rights, as this project’s record states them: each printed edition is treated as in the public domain in the United States because it was first published before 1931, and as out of copyright where protection runs for the editor’s life and 70 years (the latest editor died in 1919). The digital transcription is shared under CC BY-SA 4.0. This is the project’s own evidence, not legal advice, and no lawyer has reviewed it. Each work’s upstream repository, file name, CTS URN and file checksum are in the full source record; the upstream commit is not recorded for any work. Not in this reader: Ichneutae, held back because only 99.41% of its words could be matched between the two copies of the transcription that were compared."
+}

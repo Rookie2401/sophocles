@@ -1,14 +1,14 @@
 {
  "readerSource": {
   "repository": "Rookie2401/go-v0",
-  "commit": "10ebe457504f1509ea17d34791512bab62afcced",
+  "commit": "e2f5d1e46da90d4775e622fec11bf1c28b92d592",
   "path": "packages/sophocles",
-  "branch": "orthotext/author-editions",
+  "branch": "golexicon/aeschylus-sophocles (local)",
   "spec": "orthotext/readers/specs/sophocles.json"
  },
  "readerId": "sophocles",
  "build": {
-  "id": "ecf3416b92b8",
+  "id": "9bb9a343b1a1",
   "dataId": "04417bc41101",
   "command": "vite build -c packages/sophocles/vite.config.ts --mode standalone",
   "base": "./",
@@ -20,6 +20,12 @@
   "set": "lexicon/el/word",
   "manifestSha256": "42a8df7c284d4e32f578cbbca753c2f8d16e2e370844cd46748eca12fda2191b",
   "scope": "the tap tables of this reader read lexicon/el/word/ from this revision; every other request uses build.referenceAssetBase"
+ },
+ "occurrences": {
+  "base": "https://huggingface.co/datasets/GoLearn/language-store/resolve/8c9a4e00a2eb1aa335d0daea1cbfe3d3115fa9e3/",
+  "set": "lexicon/el/occurrences",
+  "manifestSha256": "0d247cf3873e6bd052c1547ace497b56eaccc03bfba3343aa556499b15d59e29",
+  "scope": "read only when the card section “Instances in literature” is opened"
  },
  "corpus": {
   "works": 7,
@@ -104,8 +110,8 @@
  },
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "README.md": "3b8f9b9dcb9a64a8c7d534d1dd070ca97e62a7fad953dc7c11804c76cbe8972c",
-  "assets/index-DC52KMcl.js": "fd06e086e0fff0031be9980d669868e70f7000257fa1159fbff824914983bb05",
+  "README.md": "c7f4026f05992ca80d502168c4120009ac091da07f7520a5bd22fd5605c657f5",
+  "assets/index-D8HBMSyj.js": "448efafeaf7f468ef4a2550f7c4d2239368aecba3d6fa9b59739758099ec76a6",
   "assets/index-Dxv9bYD9.css": "eba92da50938418a216290fcf827111938ecd12049f2f5b5f41ca5024a862b6d",
   "config.json": "12e3ea610e89befb344707958ecd8a63edcc471783a19f0edbc1164e18e6e1fc",
   "data/LICENSE.md": "074f1e7416243601643625b0681325d06bf186650edf594f69dc75cd8e188fb6",
@@ -137,10 +143,10 @@
   "icons/icon-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
   "icons/icon-maskable-512.png": "2eacc1635b983fae28bb6d1fd88406e26879b8f6446d0f47e875439f777fb988",
   "icons/icon.svg": "28324cafed0d0f79f0795440272fa196da855d2089d7bbe52de5baf04458d59a",
-  "index.html": "fef7746d19e3f0553203288a8845d031c8b55b5974c464bec039c57ef0ff2869",
+  "index.html": "85aa5444e799194a4e37f912ba0a758fd61d0b33a2c609da66de7e6dde776605",
   "manifest.webmanifest": "bfb9d30853ae09d86519d92d0fea5929bae4994c07f560127633e1530588bdfe",
   "provenance/CORRECTIONS.md": "3d86e387c4483b659b0a0b32cbd5e42b30a068b5bc25c12a3a9ecb60b8fa6398",
-  "provenance/NOTICE.md": "4c9d1ccc2660919c7a77e1076519e78792fe681bc81b0da0c5805b6014a6ffec",
-  "sw.js": "ecbc75e1d0bb313a9b1a03bbfaeecf385f1f140b91b62ebac04445232199f644"
+  "provenance/NOTICE.md": "0c2965b00ad146c4194dcbc530d6207da7f08d018317f61119e932e9c8a0f6eb",
+  "sw.js": "75d9745bc9a3f984106517e7b8b3e0510407be7d8d6cece3c7b59e2591a49ac9"
  }
 }
